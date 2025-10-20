@@ -1,0 +1,90 @@
+import { StyleSheet } from "react-native";
+import { fontSize } from './../../utils/Theme';
+
+
+
+export const styles = StyleSheet.create({
+  safeArea: {
+    flex: 1,
+    backgroundColor: '#f6f8fc',
+  },
+  container: {
+    flex: 1,
+    paddingTop: fontSize(32),
+    backgroundColor: '#f6f8fc',
+  },
+  title: {
+    fontSize: fontSize(22),
+    fontWeight: 'bold',
+    color: '#2575fc',
+    alignSelf: 'center',
+    marginBottom: fontSize(12),
+    letterSpacing: 1,
+  },
+  messageBubble: {
+    backgroundColor: '#9fcaf8ff',
+    borderRadius: 35,
+    paddingVertical: fontSize(10),
+    paddingHorizontal: fontSize(30),
+    marginBottom: fontSize(10),
+    alignSelf: 'flex-start',
+    maxWidth: '85%',
+    shadowColor: '#1c1e20ff',
+    shadowOpacity: 0.08,
+    shadowRadius: 30,
+    //elevation: 2,
+    // borderLeftWidth: 4,
+    // borderLeftColor: '#2575fc',
+  },
+  messageText: {
+    fontSize: fontSize(16),
+    color: '#222',
+    marginBottom: fontSize(4),
+  },
+  timeText: {
+    fontSize: fontSize(13),
+    color: '#322e2eff',
+    alignSelf: 'flex-end',
+  },
+  inputRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    padding: fontSize(12),
+    backgroundColor: '#fff',
+    borderTopWidth: 1,
+    borderColor: '#e3e8f0',
+    borderRadius: 16,
+    margin: fontSize(10),
+    shadowColor: '#2575fc',
+    shadowOpacity: 0.08,
+    shadowRadius: 6,
+    elevation: 2,
+  },
+  input: {
+    flex: 1,
+    height: fontSize(44),
+    fontSize: fontSize(16),
+    color: '#222',
+    backgroundColor: '#f3f6fa',
+    borderRadius: 10,
+    paddingHorizontal: fontSize(14),
+    marginRight: fontSize(10),
+    borderWidth: 1,
+    borderColor: '#e3e8f0',
+  },
+  sendButton: {
+    backgroundColor: '#2575fc',
+    borderRadius: 10,
+    paddingHorizontal: fontSize(22),
+    paddingVertical: fontSize(10),
+    alignItems: 'center',
+    justifyContent: 'center',
+    elevation: 2,
+  },
+  sendButtonText: {
+    color: '#fff',
+    fontWeight: 'bold',
+    fontSize: fontSize(16),
+    letterSpacing: 1,
+  },
+});

@@ -1,4 +1,4 @@
-package com.nordstones
+package com.nordston
 
 import android.app.Application
 import com.facebook.react.PackageList

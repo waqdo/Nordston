@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "148521513417",
+    "project_id": "nordstone-f3c5b",
+    "storage_bucket": "nordstone-f3c5b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:148521513417:android:126173dcc6ffe1b20b7818",
+        "android_client_info": {
+          "package_name": "com.nordston"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-xpKJGysTxy9TfZoc0J9ykhd7tdf2RHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
